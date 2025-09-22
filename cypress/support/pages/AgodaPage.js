@@ -15,6 +15,8 @@ class AgodaPage {
   selectCity(city) {
     cy.get(`li[data-element-value="${city}"]`).click();
   }
+
+
 }
 
 export const agodaPage = new AgodaPage();
